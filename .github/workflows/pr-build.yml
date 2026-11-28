@@ -11,6 +11,7 @@ jobs:
   build:
     if: github.repository == 'zhensherlock/watermark-js-plus'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v7
